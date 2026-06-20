@@ -1,0 +1,4 @@
+Year,Revenue_Growth_Pct,Gross_Margin_Pct,EBIT_Margin_Pct,DDA_Bn,Financial_Result_Bn,Tax_Rate_Pct,Capex_Bn,WC_Change_Pct_Rev,DPS,Shares_Outstanding_M,Scenario,Rationale
+2026,1.6,24.0,8.5,9.5,0.6,33.0,7.5,0.3,5.00,660,Base Case,Recall fully absorbed. Neue Klasse launches in Debrecen H2 2026. Automotive margin recovers to 8.5% as BEV mix improves and pricing holds in N. America
+2027,4.2,25.5,9.5,10.0,0.7,33.0,7.0,0.2,7.50,658,Base Case,Neue Klasse volume ramp accelerates. China stabilizes at 18% revenue mix. Platform efficiencies reduce per-unit cost. Slight capex reduction as plant build-out completes
+2028,4.7,26.5,10.5,10.5,0.8,33.0,6.0,0.1,10.00,655,Base Case,Full Neue Klasse scale. BEV margin near parity with ICE (thesis inflection). Industrial FCF peaks. Capex declining as major platform investment cycle ends

@@ -1,0 +1,5 @@
+Year,Revenue_Bn,Cost_of_Sales_Bn,Gross_Profit_Bn,Gross_Margin_Pct,Distribution_Costs_Bn,RD_Costs_Bn,EBIT_Bn,EBIT_Margin_Pct,DDA_Bn,EBITDA_Bn,EBITDA_Margin_Pct,Financial_Result_Bn,EBT_Bn,Income_Tax_Bn,Effective_Tax_Rate_Pct,Net_Profit_Attributable_Bn,EPS_Basic,DPS,Shares_Outstanding_M,Notes
+2022,142.6,103.0,39.6,27.8,6.8,6.7,18.6,13.1,8.0,26.6,18.7,1.1,19.7,6.5,33.0,18.6,28.50,8.50,652,Includes ~EUR 6bn one-time gain from Mercedes-Benz stake disposal. Normalized EBIT ~EUR 13-14bn
+2023,155.2,114.1,41.1,26.5,8.1,7.0,17.1,11.0,8.3,25.4,16.4,0.8,17.9,5.7,31.8,12.2,18.54,6.00,658,Record revenue year. Pricing power strong pre-EV normalization
+2024,142.4,113.1,29.3,20.6,7.5,7.2,8.6,6.0,8.8,17.4,12.2,0.7,9.3,3.3,35.5,5.1,7.60,3.70,660,Heavily impacted by Integrated Braking System recall (H2 2024). Recall costs ~EUR 1.5bn charged to EBIT
+2025,139.8,108.2,31.6,22.6,7.3,7.4,10.5,7.5,9.0,19.5,13.9,0.6,11.1,3.7,33.3,7.4,11.20,4.00,660,Estimated. Verify against BMW AR2025 (published March 2026). Partial margin recovery as recall costs abate
