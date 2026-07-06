@@ -96,6 +96,16 @@ BMW's EBIT margin collapsed from 11.0% (FY2023) to 6.0% (FY2024) — the largest
 
 ---
 
+## Key Findings (corrected 06 July 2026 — see note below on why these numbers changed)
+
+**FY2025A actuals (real, not modelled):** Automotive EBIT margin came in at 5.3% and Automotive segment free cash flow at EUR 3.24bn — both sourced directly from BMW's FY2025 results press release (12 March 2026). An earlier version of this model had FY2026E Automotive margin at 8.5% and had never checked that assumption against what actually happened in FY2025; once the real FY2025A figures came in, the FY2026-28E forecast was rebuilt from BMW's own stated guidance (Automotive EBIT margin 4-6% for FY2026) rather than the original, more optimistic assumption.
+
+**Corrected forecast trajectory:** Automotive EBIT margin now modelled at 5.0% (FY2026E) → 6.5% (FY2027E) → 8.0% (FY2028E) — the FY2028E figure is deliberately set *above* BMW's own 5-7% through-cycle target band as an explicit bull-case assumption (full Neue Klasse cost efficiencies), not an extrapolation error. FY2025A Industrial FCF of EUR 3.24bn is the real base the forecast builds from — a large correction from this model's original EUR 11.6bn estimate, which is exactly the kind of error that would have propagated straight into P4's DCF valuation if it hadn't been caught.
+
+**Why this matters more than the specific numbers:** the original bug wasn't a typo — it was applying an Automotive-margin assumption to Group revenue instead of Automotive revenue, and building forecast FCF off Group net income (which includes ~EUR 2.4bn/year of Financial Services profit that isn't part of Automotive cash generation). Both are the kind of structural modelling errors that look fine until you check them against what the company actually reported.
+
+---
+
 ## What Comes Next
 
-**BMW DCF Valuation:** The Industrial FCF figures from this model (€11.6bn in FY2025A, growing to €16.5bn in FY2028E) are the direct inputs to a discounted cash flow valuation. WACC is derived from BMW's beta, the ECB deposit rate as risk-free rate, and a European equity risk premium (~5.5%). Output: a price target with upside/downside scenarios tied to Neue Klasse execution and China revenue trajectory.
+**BMW DCF Valuation (P4):** The corrected Industrial FCF figures from this model (EUR 3.24bn FY2025A, growing under the revised forecast above) are the direct inputs to the discounted cash flow valuation in P4. WACC is derived from BMW's beta, the German 10-year Bund as risk-free rate, and a European equity risk premium (~5.5%). See P4's README for the resulting valuation and an important caveat about how far the explicit forecast still sits above FY2025A's actual base.
